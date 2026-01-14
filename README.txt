@@ -1,5 +1,5 @@
 # SICAP - Sistema de Control de Asistencias (Tungurahua)
-**Desarrollado por:** Ing. Fabian Rivas
+**Desarrollado por:** Daniela Resabala
 **Asignatura:** Sistemas de Información
 
 ## 1. Descripción del Proyecto
@@ -22,4 +22,5 @@ Sistema de escritorio desarrollado en Python para la gestión automatizada de as
 5.  Ejecutar la aplicación:
     ```bash
     python src/main.py
+
     ```
