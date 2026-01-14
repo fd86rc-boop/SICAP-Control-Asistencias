@@ -1,0 +1,25 @@
+# Informe de Avance - Semana 3
+## Desarrollo del Módulo "Core" y Persistencia
+
+### Resumen del Avance
+Se ha completado la construcción del módulo principal (Core) integrando las tres capas de la arquitectura propuesta: Interfaz Gráfica, Lógica de Negocio y Persistencia de Datos.
+
+### Funcionalidades Implementadas
+1.  **Capa Lógica (Business Logic):**
+    * Implementación de la clase `AttendanceCore`.
+    * **Validación de Identidad:** Algoritmo matemático (Módulo 10) para verificar cédulas reales de Ecuador.
+    * **Reglas de Horario:** Restricciones programáticas para horarios de almuerzo (12:00-15:00) y salidas (17:00+).
+
+2.  **Capa de Datos (Persistence):**
+    * Implementación de la clase `AttendanceRepository`.
+    * Conexión segura a MySQL mediante `mysql-connector`.
+    * Uso de **consultas parametrizadas** para prevenir inyección SQL (Seguridad).
+
+3.  **Capa de Presentación (GUI):**
+    * Desarrollo de interfaz con `Tkinter`.
+    * Visualización en tiempo real de la tabla de base de datos dentro de la aplicación.
+    * Alertas visuales (Pop-ups) para retroalimentación de errores y confirmaciones.
+
+### Principios de Calidad (Clean Code)
+* **Responsabilidad Única (SRP):** Separación estricta entre la lógica de validación y la interfaz de usuario.
+* **Sanitización:** Control de excepciones (`try-except`) para evitar cierres inesperados.
